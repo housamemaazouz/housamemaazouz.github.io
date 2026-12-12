@@ -152,11 +152,13 @@ a{color:inherit;text-decoration:none}
 .card h3{font-size:1.25rem;letter-spacing:-0.03em;margin-bottom:8px}
 .card-sub{font-size:.85rem;color:var(--ink-3);margin-bottom:12px}
 .card p.card-txt{color:var(--ink-2);font-size:.9375rem;line-height:1.6}
-.card-foot{margin-top:auto;padding-top:18px}
+.card-foot{margin-top:auto;padding-top:18px;display:flex;flex-wrap:wrap;align-items:center;gap:8px 20px}
 .ext{display:inline-flex;align-items:center;gap:7px;font-size:.9rem;font-weight:500;color:var(--accent);border-bottom:1px solid transparent;transition:border-color .2s var(--ease)}
 .ext svg{width:13px;height:13px;transition:transform .25s var(--ease)}
 .ext:hover{border-bottom-color:var(--accent)}
 .ext:hover svg{transform:translate(2px,-2px)}
+.ext-code{color:var(--ink-3)}
+.ext-code:hover{color:var(--ink);border-bottom-color:var(--line-2)}
 .ext-note{font-family:var(--mono);font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-3)}
 .tl-item{position:relative;padding:0 0 28px 24px;border-left:1px solid var(--line)}
 .tl-item:last-child{padding-bottom:0;border-left-color:transparent}
@@ -263,7 +265,7 @@ a{color:inherit;text-decoration:none}
       <div class="rail">
         <span class="num">01</span>
         <h2 id="work-h">Selected work</h2>
-        <p>A live client site and a full-stack platform built as an academic project.</p>
+        <p>A live client site, three products I built on my own, and a full-stack academic project.</p>
       </div>
       <div class="cards">
         <article class="card">
@@ -278,6 +280,66 @@ a{color:inherit;text-decoration:none}
             <div class="card-foot">
               <a class="ext" href="https://www.accentermaroc.com/" target="_blank" rel="noopener noreferrer">accentermaroc.com
                 <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M5 11L11 5M11 5H6M11 5v5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                <span class="visually-hidden"> (opens in a new tab)</span>
+              </a>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="media">
+            <img src="assets/shots/azahar.svg" width="1200" height="750" loading="lazy" decoding="async" alt="AZAHAR collection page: three perfume bottles above family filters and a note search field">
+          </div>
+          <div class="card-body">
+            <ul class="tags"><li class="tag">Personal project</li><li class="tag">HTML</li><li class="tag">CSS</li><li class="tag">JavaScript</li></ul>
+            <h3>AZAHAR</h3>
+            <p class="card-sub">Perfume house website, in French</p>
+            <p class="card-txt">Nine pages for a perfume house in Casablanca: twelve perfumes with family filters and a live note search, product pages with size pricing, a cart that survives a reload, a journal, and a demo checkout. The bottles are drawn as SVG, so there are no image files.</p>
+            <div class="card-foot">
+              <a class="ext" href="https://housamemaazouz.github.io/azahar/" target="_blank" rel="noopener noreferrer">Live site
+                <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M5 11L11 5M11 5H6M11 5v5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                <span class="visually-hidden"> (opens in a new tab)</span>
+              </a>
+              <a class="ext ext-code" href="https://github.com/housamemaazouz/azahar" target="_blank" rel="noopener noreferrer">Code
+                <span class="visually-hidden"> (opens in a new tab)</span>
+              </a>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="media">
+            <img src="assets/shots/cv-atelier.svg" width="1200" height="750" loading="lazy" decoding="async" alt="CV Atelier editor: a form on the left and a live A4 CV preview on the right, with template and export controls">
+          </div>
+          <div class="card-body">
+            <ul class="tags"><li class="tag">Personal project</li><li class="tag">JavaScript</li><li class="tag">Print CSS</li><li class="tag">localStorage</li></ul>
+            <h3>CV Atelier</h3>
+            <p class="card-sub">CV and cover-letter builder, in French</p>
+            <p class="card-txt">Enter your details once and the site lays them out in seven A4 templates, writes the cover letter in French or English, and prints a clean PDF. No account, no server: everything stays in the browser.</p>
+            <div class="card-foot">
+              <a class="ext" href="https://housamemaazouz.github.io/cv-studio/" target="_blank" rel="noopener noreferrer">Live site
+                <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M5 11L11 5M11 5H6M11 5v5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                <span class="visually-hidden"> (opens in a new tab)</span>
+              </a>
+              <a class="ext ext-code" href="https://github.com/housamemaazouz/cv-studio" target="_blank" rel="noopener noreferrer">Code
+                <span class="visually-hidden"> (opens in a new tab)</span>
+              </a>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="media">
+            <img src="assets/shots/relance.svg" width="1200" height="750" loading="lazy" decoding="async" alt="Relance dashboard: four KPI cards, a weekly applications chart and a conversion funnel, with a sidebar of sections">
+          </div>
+          <div class="card-body">
+            <ul class="tags"><li class="tag">Personal project</li><li class="tag">JavaScript</li><li class="tag">Charts</li><li class="tag">localStorage</li></ul>
+            <h3>Relance</h3>
+            <p class="card-sub">Job-application tracker, in French</p>
+            <p class="card-txt">A dashboard with KPIs and charts, a filterable list and a kanban board you drag between stages, notes and a timeline on every application, analytics and a dark mode. It is wired to CV Atelier: from an application you prepare the CV and letter for that employer, and the record shows it.</p>
+            <div class="card-foot">
+              <a class="ext" href="https://housamemaazouz.github.io/jobtrack/" target="_blank" rel="noopener noreferrer">Live site
+                <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M5 11L11 5M11 5H6M11 5v5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                <span class="visually-hidden"> (opens in a new tab)</span>
+              </a>
+              <a class="ext ext-code" href="https://github.com/housamemaazouz/jobtrack" target="_blank" rel="noopener noreferrer">Code
                 <span class="visually-hidden"> (opens in a new tab)</span>
               </a>
             </div>
@@ -399,7 +461,7 @@ a{color:inherit;text-decoration:none}
 <footer class="site-foot">
   <div class="shell foot-in">
     <span>&copy; 2026 Housame Maazouz</span>
-    <span>Details as of 10 December 2026</span>
+    <span>Details as of 12 December 2026</span>
     <a href="#top">Back to top &uarr;</a>
   </div>
 </footer>
